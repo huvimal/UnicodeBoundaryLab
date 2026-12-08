@@ -1,0 +1,12 @@
+{
+  "number": 79,
+  "name": "UnicodeBoundaryLab",
+  "short": "Unicode text boundaries",
+  "summary": "Compare normalization and word-token outcomes for width, combining, zero-width and confusable fixtures.",
+  "scope": "Authored Unicode normalization/token-boundary counterexamples using Python Unicode data. Not language identification, grapheme segmentation or a universal spoofing filter.",
+  "skills": [
+    "Python",
+    "Data Processing",
+    "Software Testing"
+  ]
+}
